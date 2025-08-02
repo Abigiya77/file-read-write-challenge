@@ -1,0 +1,5 @@
+Python makes it easy to work with files.
+You can read, write, and modify text effortlessly.
+Error handling is important for smooth programs.
+Coding helps solve real-life problems creatively.
+Keep practicing, and you'll become unstoppable!
